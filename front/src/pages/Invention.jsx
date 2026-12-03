@@ -2,6 +2,7 @@ import { Link, useParams } from 'react-router-dom'
 import { useTranslation } from 'react-i18next'
 import { useMusee } from '../context/MuseeContext'
 import { champ } from '../lib/api'
+import ImageInvention from '../components/ImageInvention'
 
 export default function Invention() {
   const { slug } = useParams()
@@ -32,13 +33,7 @@ export default function Invention() {
         </Link>
       )}
       <div className="rounded-3xl border border-slate-200 bg-white p-8 shadow-sm dark:border-slate-700 dark:bg-slate-800">
-        {inv.image ? (
-          <img src={inv.image} alt="" className="mb-4 max-h-72 w-full rounded-xl object-cover" />
-        ) : (
-          <p className="text-6xl" aria-hidden="true">
-            {inv.emoji}
-          </p>
-        )}
+        <ImageInvention invention={inv} className="aspect-video w-full rounded-xl" />
         <h1 className="mt-4 text-3xl font-extrabold">{champ(inv, 'titre', lng)}</h1>
         {fiction && (
           <p className="mt-2 inline-block rounded-full bg-violet-100 px-3 py-1 text-sm font-semibold text-violet-900 dark:bg-violet-900 dark:text-violet-100">

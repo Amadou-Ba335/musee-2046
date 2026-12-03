@@ -69,6 +69,9 @@ Il y a **deux** mécanismes :
    dans **IndexedDB** (une petite base de données du navigateur). Si le réseau manque, on lit cette copie.
    S'il n'y a encore aucune copie, on utilise les données intégrées au code. Code : `front/src/lib/api.js`.
 
+Les illustrations des inventions (`front/public/images/inventions/`) sont aussi gardées par le service worker,
+donc elles restent visibles hors ligne. Une image envoyée dans Strapi est mise en cache dès qu'elle a été vue une fois.
+
 Le quiz, le défi bilingue et le meilleur score (dans `localStorage`) n'ont jamais besoin du réseau.
 
 ## 5. Tester le hors connexion avec les DevTools (Chrome / Edge)
@@ -126,6 +129,7 @@ Le code est dans `front/src/context/TraverseeContext.jsx` (liste `EVENEMENTS` : 
 | Changer les textes de l'interface | `front/src/locales/fr.json` et `en.json` |
 | Ajouter des questions au quiz | `front/src/data/quiz.js` |
 | Ajouter une invention | Admin Strapi, ou `backend/data/musee.json` + `front/src/data/musee.json` (données de secours) |
+| Changer l'illustration d'une invention | `front/public/images/inventions/<slug>.svg` (ou envoyer une image dans le champ **image** de Strapi : elle passe en priorité) |
 | Changer l'ordre / la durée des événements | `front/src/context/TraverseeContext.jsx` |
 
 ## 9. Déploiement (pistes)

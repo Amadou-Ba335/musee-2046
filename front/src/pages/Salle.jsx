@@ -2,6 +2,7 @@ import { Link, useParams } from 'react-router-dom'
 import { useTranslation } from 'react-i18next'
 import { useMusee } from '../context/MuseeContext'
 import { champ } from '../lib/api'
+import ImageInvention from '../components/ImageInvention'
 
 export default function Salle() {
   const { slug } = useParams()
@@ -36,19 +37,19 @@ export default function Salle() {
       <ul className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
         {inventions.map((inv) => (
           <li key={inv.slug}>
-            <article className="flex h-full flex-col rounded-2xl border border-slate-200 bg-white p-5 shadow-sm dark:border-slate-700 dark:bg-slate-800">
-              <span className="text-4xl" aria-hidden="true">
-                {inv.emoji}
-              </span>
-              <p className="mt-2 font-mono font-bold text-indigo-700 dark:text-indigo-300">{inv.annee}</p>
-              <h2 className="text-lg font-bold">{champ(inv, 'titre', lng)}</h2>
-              <Link
-                to={`/inventions/${inv.slug}`}
-                className="mt-auto pt-3 font-semibold text-indigo-700 underline dark:text-indigo-300"
-              >
-                {t('salle.voir')}
-                <span className="sr-only"> : {champ(inv, 'titre', lng)}</span>
-              </Link>
+            <article className="flex h-full flex-col overflow-hidden rounded-2xl border border-slate-200 bg-white shadow-sm dark:border-slate-700 dark:bg-slate-800">
+              <ImageInvention invention={inv} className="aspect-video w-full" />
+              <div className="flex flex-1 flex-col p-5">
+                <p className="font-mono font-bold text-indigo-700 dark:text-indigo-300">{inv.annee}</p>
+                <h2 className="text-lg font-bold">{champ(inv, 'titre', lng)}</h2>
+                <Link
+                  to={`/inventions/${inv.slug}`}
+                  className="mt-auto pt-3 font-semibold text-indigo-700 underline dark:text-indigo-300"
+                >
+                  {t('salle.voir')}
+                  <span className="sr-only"> : {champ(inv, 'titre', lng)}</span>
+                </Link>
+              </div>
             </article>
           </li>
         ))}
