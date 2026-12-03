@@ -1,0 +1,120 @@
+{
+  "app": {
+    "titre": "Musée des réussites de l'Humanité",
+    "sousTitre": "2006 → 2046 : 40 ans d'inventions et de découvertes",
+    "evitement": "Aller au contenu",
+    "accueil": "Accueil",
+    "salles": "Salles",
+    "quiz": "Quiz",
+    "langue": "Langue",
+    "changerLangue": "Switch to English",
+    "modeSombre": "Activer le mode sombre",
+    "modeClair": "Activer le mode clair",
+    "pied": "Nuit de l'Info 2026 · Défi Eurotunnel · Musée virtuel accessible à tous"
+  },
+  "accueil": {
+    "intro": "Nous sommes en 2046. Bienvenue dans le musée virtuel qui raconte les grandes réussites de l'Humanité. Choisissez une salle ou partez en voyage sous la Manche : le musée continue de fonctionner, même sans réseau.",
+    "embarquer": "Embarquer pour la Traversée",
+    "embarquerAide": "Une visite guidée de 3 minutes environ, pensée pour les familles.",
+    "nosSalles": "Nos salles",
+    "inventions_one": "{{count}} invention",
+    "inventions_other": "{{count}} inventions",
+    "frise": "La frise du temps"
+  },
+  "salle": {
+    "introuvable": "Cette salle n'existe pas.",
+    "retour": "← Retour à l'accueil",
+    "voir": "Voir la fiche"
+  },
+  "invention": {
+    "introuvable": "Cette invention n'existe pas.",
+    "annee": "Année",
+    "salle": "Salle",
+    "retourSalle": "← Retour à la salle",
+    "fiction": "Fiction d'anticipation"
+  },
+  "statut": {
+    "chargement": "Chargement du musée…",
+    "enLigne": "En ligne · données à jour depuis le serveur du musée.",
+    "cache": "Hors connexion · vous visitez la version enregistrée le {{date}}. Tout reste consultable.",
+    "integre": "Serveur du musée injoignable · vous visitez la version intégrée à l'application. Tout reste consultable.",
+    "horsLigne": "Vous êtes hors ligne.",
+    "lent": "Connexion lente détectée · le musée utilise ses données enregistrées pour rester rapide.",
+    "tunnel": "Réseau coupé dans le tunnel (simulation) · le musée fonctionne avec ses données enregistrées.",
+    "reessayer": "Réessayer"
+  },
+  "traversee": {
+    "titre": "Traversée sous la Manche",
+    "prochain": "Prochain événement dans {{s}} s",
+    "enPause": "Voyage en pause",
+    "suivant": "Événement suivant",
+    "pause": "Mettre en pause",
+    "reprendre": "Reprendre",
+    "debarquer": "Débarquer",
+    "terminer": "Terminer le voyage",
+    "etape": "Étape {{n}} sur {{total}}",
+    "attente": "Le voyage reprendra quand vous aurez fini votre activité.",
+    "evenements": {
+      "embarquement": {
+        "titre": "Embarquement à Coquelles",
+        "message": "Bienvenue à bord ! Le train part de France. Le musée a enregistré toutes ses salles pour le voyage."
+      },
+      "tunnel": {
+        "titre": "Entrée dans le tunnel",
+        "message": "Nous passons sous la mer : l'écran passe en mode sombre et le réseau est coupé. Pas d'inquiétude, le musée reste disponible."
+      },
+      "remous": {
+        "titre": "Quelques remous",
+        "message": "Le train tremble un peu. Tenez-vous bien, la visite continue !"
+      },
+      "controle": {
+        "titre": "Contrôle britannique",
+        "message": "Bienvenue au Royaume-Uni ! Le musée parle maintenant anglais."
+      },
+      "pause": {
+        "titre": "Pause en famille",
+        "message": "C'est l'heure d'une pause en famille ! Choisissez une activité hors ligne : un quiz ou un défi bilingue."
+      },
+      "retourFr": {
+        "titre": "Retour côté français",
+        "message": "Nous revoilà en France : le musée reparle français, la lumière et le réseau reviennent."
+      },
+      "arrivee": {
+        "titre": "Arrivée",
+        "message": "Voyage terminé ! Merci d'avoir visité le musée pendant la traversée."
+      }
+    }
+  },
+  "pause": {
+    "titre": "Pause en famille",
+    "intro": "Ces activités marchent sans connexion. Jouez ensemble !",
+    "quiz": "Quiz « Inventions du futur »",
+    "quizAide": "8 questions sur les inventions du musée.",
+    "defi": "Défi bilingue",
+    "defiAide": "Associez chaque mot français à sa traduction anglaise.",
+    "fermer": "Fermer et reprendre le voyage"
+  },
+  "quiz": {
+    "titre": "Quiz « Inventions du futur »",
+    "intro": "Testez vos connaissances sur les inventions du musée. Le quiz fonctionne hors connexion.",
+    "question": "Question {{n}} / {{total}}",
+    "bravo": "Bonne réponse !",
+    "rate": "Pas tout à fait. La bonne réponse était : {{r}}",
+    "suivante": "Question suivante",
+    "resultat": "Résultat",
+    "score": "Votre score : {{score}} / {{total}}",
+    "meilleur": "Meilleur score enregistré sur cet appareil : {{score}} / {{total}}",
+    "rejouer": "Rejouer",
+    "voirFiche": "Voir la fiche de l'invention"
+  },
+  "defi": {
+    "titre": "Défi bilingue",
+    "intro": "Choisissez un mot en français, puis sa traduction en anglais.",
+    "francais": "Français",
+    "anglais": "Anglais",
+    "trouve": "Bravo, paire trouvée !",
+    "erreur": "Ce n'est pas la bonne paire, essayez encore.",
+    "gagne": "Toutes les paires sont trouvées ! Bravo à toute la famille.",
+    "rejouer": "Rejouer"
+  }
+}

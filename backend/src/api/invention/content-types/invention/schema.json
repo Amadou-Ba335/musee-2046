@@ -1,0 +1,17 @@
+{
+  "kind": "collectionType",
+  "collectionName": "inventions",
+  "info": { "singularName": "invention", "pluralName": "inventions", "displayName": "Invention", "description": "Une invention ou découverte exposée dans le musée" },
+  "options": { "draftAndPublish": true },
+  "attributes": {
+    "titre": { "type": "string", "required": true },
+    "titre_en": { "type": "string" },
+    "slug": { "type": "uid", "targetField": "titre", "required": true },
+    "annee": { "type": "integer", "required": true, "min": 2006, "max": 2046 },
+    "emoji": { "type": "string" },
+    "description": { "type": "text" },
+    "description_en": { "type": "text" },
+    "image": { "type": "media", "multiple": false, "allowedTypes": ["images"] },
+    "salle": { "type": "relation", "relation": "manyToOne", "target": "api::salle.salle", "inversedBy": "inventions" }
+  }
+}

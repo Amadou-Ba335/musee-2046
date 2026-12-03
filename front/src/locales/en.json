@@ -1,0 +1,99 @@
+{
+  "app": {
+    "titre": "Museum of Humanity's Achievements",
+    "sousTitre": "2006 → 2046: 40 years of inventions and discoveries",
+    "evitement": "Skip to content",
+    "accueil": "Home",
+    "salles": "Halls",
+    "quiz": "Quiz",
+    "langue": "Language",
+    "changerLangue": "Passer en français",
+    "modeSombre": "Turn on dark mode",
+    "modeClair": "Turn on light mode",
+    "pied": "Nuit de l'Info 2026 · Eurotunnel challenge · A virtual museum for everyone"
+  },
+  "accueil": {
+    "intro": "The year is 2046. Welcome to the virtual museum of humanity's great achievements. Pick a hall or travel under the Channel: the museum keeps working, even without a network.",
+    "embarquer": "Board the Crossing",
+    "embarquerAide": "A guided tour of about 3 minutes, designed for families.",
+    "nosSalles": "Our halls",
+    "inventions_one": "{{count}} invention",
+    "inventions_other": "{{count}} inventions",
+    "frise": "Timeline"
+  },
+  "salle": {
+    "introuvable": "This hall does not exist.",
+    "retour": "← Back to home",
+    "voir": "See details"
+  },
+  "invention": {
+    "introuvable": "This invention does not exist.",
+    "annee": "Year",
+    "salle": "Hall",
+    "retourSalle": "← Back to the hall",
+    "fiction": "Speculative fiction"
+  },
+  "statut": {
+    "chargement": "Loading the museum…",
+    "enLigne": "Online · data is up to date from the museum server.",
+    "cache": "Offline · you are visiting the version saved on {{date}}. Everything is still available.",
+    "integre": "Museum server unreachable · you are visiting the version built into the app. Everything is still available.",
+    "horsLigne": "You are offline.",
+    "lent": "Slow connection detected · the museum uses its saved data to stay fast.",
+    "tunnel": "No network in the tunnel (simulation) · the museum runs on its saved data.",
+    "reessayer": "Try again"
+  },
+  "traversee": {
+    "titre": "Crossing under the Channel",
+    "prochain": "Next event in {{s}} s",
+    "enPause": "Journey paused",
+    "suivant": "Next event",
+    "pause": "Pause",
+    "reprendre": "Resume",
+    "debarquer": "Get off",
+    "terminer": "End the journey",
+    "etape": "Step {{n}} of {{total}}",
+    "attente": "The journey will resume when you finish your activity.",
+    "evenements": {
+      "embarquement": { "titre": "Boarding at Coquelles", "message": "Welcome aboard! The train leaves France. The museum has saved all its halls for the journey." },
+      "tunnel": { "titre": "Entering the tunnel", "message": "We are going under the sea: the screen switches to dark mode and the network is cut. Don't worry, the museum is still available." },
+      "remous": { "titre": "A few bumps", "message": "The train is shaking a little. Hold on, the tour goes on!" },
+      "controle": { "titre": "UK border check", "message": "Welcome to the United Kingdom! The museum now speaks English." },
+      "pause": { "titre": "Family break", "message": "Time for a family break! Choose an offline activity: a quiz or a bilingual challenge." },
+      "retourFr": { "titre": "Back to France", "message": "Back in France: the museum speaks French again, light and network are back." },
+      "arrivee": { "titre": "Arrival", "message": "Journey complete! Thank you for visiting the museum during the crossing." }
+    }
+  },
+  "pause": {
+    "titre": "Family break",
+    "intro": "These activities work without a connection. Play together!",
+    "quiz": "\"Inventions of the future\" quiz",
+    "quizAide": "8 questions about the museum's inventions.",
+    "defi": "Bilingual challenge",
+    "defiAide": "Match each French word with its English translation.",
+    "fermer": "Close and resume the journey"
+  },
+  "quiz": {
+    "titre": "\"Inventions of the future\" quiz",
+    "intro": "Test your knowledge of the museum's inventions. The quiz works offline.",
+    "question": "Question {{n}} / {{total}}",
+    "bravo": "Correct!",
+    "rate": "Not quite. The right answer was: {{r}}",
+    "suivante": "Next question",
+    "resultat": "Result",
+    "score": "Your score: {{score}} / {{total}}",
+    "meilleur": "Best score on this device: {{score}} / {{total}}",
+    "rejouer": "Play again",
+    "voirFiche": "See the invention"
+  },
+  "defi": {
+    "titre": "Bilingual challenge",
+    "intro": "Pick a French word, then its English translation.",
+    "francais": "French",
+    "anglais": "English",
+    "trouve": "Well done, pair found!",
+    "erreur": "That's not the right pair, try again.",
+    "gagne": "All pairs found! Well done, everyone.",
+    "rejouer": "Play again"
+  }
+}

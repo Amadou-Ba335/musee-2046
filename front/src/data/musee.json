@@ -1,0 +1,152 @@
+{
+  "salles": [
+    {
+      "slug": "numerique",
+      "nom": "Salle du numérique",
+      "nom_en": "Digital Hall",
+      "icone": "📱",
+      "ordre": 1,
+      "description": "Les outils qui ont changé notre façon de communiquer, d'apprendre et de créer.",
+      "description_en": "The tools that changed the way we communicate, learn and create."
+    },
+    {
+      "slug": "sante",
+      "nom": "Salle de la santé",
+      "nom_en": "Health Hall",
+      "icone": "🧬",
+      "ordre": 2,
+      "description": "Les découvertes qui ont permis de mieux comprendre et soigner le corps humain.",
+      "description_en": "The discoveries that helped us understand and heal the human body."
+    },
+    {
+      "slug": "espace",
+      "nom": "Salle de l'espace",
+      "nom_en": "Space Hall",
+      "icone": "🚀",
+      "ordre": 3,
+      "description": "Voir plus loin, voyager plus loin : l'Humanité explore l'Univers.",
+      "description_en": "Seeing further, travelling further: humanity explores the Universe."
+    },
+    {
+      "slug": "anticipation",
+      "nom": "Salle d'anticipation (2027-2046)",
+      "nom_en": "Future Hall (2027-2046)",
+      "icone": "🔮",
+      "ordre": 4,
+      "description": "Les inventions imaginées pour les années à venir. Attention : c'est de la fiction !",
+      "description_en": "Inventions imagined for the years ahead. Careful: this is fiction!"
+    }
+  ],
+  "inventions": [
+    {
+      "slug": "smartphone-tactile",
+      "titre": "Le smartphone tactile",
+      "titre_en": "The touchscreen smartphone",
+      "annee": 2007,
+      "emoji": "📱",
+      "salle": "numerique",
+      "description": "Un téléphone sans clavier, piloté avec les doigts. Il met Internet, l'appareil photo et des milliers d'applications dans la poche de milliards de personnes.",
+      "description_en": "A phone with no keyboard, controlled with your fingers. It puts the Internet, a camera and thousands of apps in the pockets of billions of people."
+    },
+    {
+      "slug": "apprentissage-profond",
+      "titre": "L'apprentissage profond",
+      "titre_en": "Deep learning",
+      "annee": 2012,
+      "emoji": "🧠",
+      "salle": "numerique",
+      "description": "Des réseaux de neurones artificiels apprennent à reconnaître des images bien mieux qu'avant. C'est le point de départ de l'intelligence artificielle moderne.",
+      "description_en": "Artificial neural networks learn to recognise images far better than before. It is the starting point of modern artificial intelligence."
+    },
+    {
+      "slug": "ia-conversationnelle",
+      "titre": "L'IA conversationnelle grand public",
+      "titre_en": "Conversational AI for everyone",
+      "annee": 2022,
+      "emoji": "💬",
+      "salle": "numerique",
+      "description": "Des assistants capables de dialoguer en langage naturel deviennent accessibles à tous. On peut leur poser une question comme à une personne.",
+      "description_en": "Assistants able to chat in natural language become available to everyone. You can ask them a question as you would ask a person."
+    },
+    {
+      "slug": "crispr",
+      "titre": "Les ciseaux génétiques CRISPR-Cas9",
+      "titre_en": "CRISPR-Cas9 genetic scissors",
+      "annee": 2012,
+      "emoji": "✂️",
+      "salle": "sante",
+      "description": "Emmanuelle Charpentier et Jennifer Doudna décrivent un outil qui permet de modifier l'ADN avec précision. Elles reçoivent le prix Nobel de chimie en 2020.",
+      "description_en": "Emmanuelle Charpentier and Jennifer Doudna describe a tool that can edit DNA precisely. They receive the Nobel Prize in Chemistry in 2020."
+    },
+    {
+      "slug": "vaccins-arnm",
+      "titre": "Les vaccins à ARN messager",
+      "titre_en": "mRNA vaccines",
+      "annee": 2020,
+      "emoji": "💉",
+      "salle": "sante",
+      "description": "Au lieu d'injecter un virus affaibli, on donne au corps la « recette » pour se défendre. Ces vaccins ont été mis au point en moins d'un an contre la COVID-19.",
+      "description_en": "Instead of injecting a weakened virus, we give the body the 'recipe' to defend itself. These vaccines were developed in less than a year against COVID-19."
+    },
+    {
+      "slug": "alphafold",
+      "titre": "La prédiction des protéines (AlphaFold)",
+      "titre_en": "Protein structure prediction (AlphaFold)",
+      "annee": 2020,
+      "emoji": "🔬",
+      "salle": "sante",
+      "description": "Une IA devine la forme 3D des protéines à partir de leur composition. Un problème vieux de 50 ans est en grande partie résolu, ce qui accélère la recherche de médicaments.",
+      "description_en": "An AI predicts the 3D shape of proteins from their building blocks. A 50-year-old problem is largely solved, speeding up drug research."
+    },
+    {
+      "slug": "fusee-reutilisable",
+      "titre": "La fusée réutilisable",
+      "titre_en": "The reusable rocket",
+      "annee": 2015,
+      "emoji": "🚀",
+      "salle": "espace",
+      "description": "Pour la première fois, le premier étage d'une fusée orbitale revient se poser debout sur Terre. Aller dans l'espace devient beaucoup moins cher.",
+      "description_en": "For the first time, the first stage of an orbital rocket comes back and lands upright on Earth. Going to space becomes much cheaper."
+    },
+    {
+      "slug": "ondes-gravitationnelles",
+      "titre": "La détection des ondes gravitationnelles",
+      "titre_en": "Detection of gravitational waves",
+      "annee": 2015,
+      "emoji": "🌌",
+      "salle": "espace",
+      "description": "Les détecteurs LIGO captent des vibrations de l'espace-temps créées par la fusion de deux trous noirs, comme Einstein l'avait prédit 100 ans plus tôt.",
+      "description_en": "The LIGO detectors pick up ripples in space-time created by two merging black holes, as Einstein had predicted 100 years earlier."
+    },
+    {
+      "slug": "image-trou-noir",
+      "titre": "La première image d'un trou noir",
+      "titre_en": "The first image of a black hole",
+      "annee": 2019,
+      "emoji": "🕳️",
+      "salle": "espace",
+      "description": "En reliant des radiotélescopes du monde entier, les scientifiques photographient l'ombre du trou noir au cœur de la galaxie M87.",
+      "description_en": "By linking radio telescopes all over the world, scientists photograph the shadow of the black hole at the heart of the M87 galaxy."
+    },
+    {
+      "slug": "traducteur-universel",
+      "titre": "Le traducteur universel de poche",
+      "titre_en": "The pocket universal translator",
+      "annee": 2031,
+      "emoji": "🗣️",
+      "salle": "anticipation",
+      "description": "(Fiction) Une petite oreillette traduit n'importe quelle conversation en temps réel, même sans réseau. Idéal dans un train sous la Manche !",
+      "description_en": "(Fiction) A small earpiece translates any conversation in real time, even without a network. Perfect on a train under the Channel!"
+    },
+    {
+      "slug": "fusion-commerciale",
+      "titre": "La première centrale à fusion",
+      "titre_en": "The first fusion power plant",
+      "annee": 2041,
+      "emoji": "☀️",
+      "salle": "anticipation",
+      "description": "(Fiction) Une centrale produit de l'électricité en imitant le Soleil : on fusionne des atomes légers. Une énergie abondante et sans CO2.",
+      "description_en": "(Fiction) A power plant produces electricity by imitating the Sun: light atoms are fused together. Abundant, CO2-free energy."
+    }
+  ]
+}
