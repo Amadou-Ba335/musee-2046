@@ -132,9 +132,10 @@ Le code est dans `front/src/context/TraverseeContext.jsx` (liste `EVENEMENTS` : 
 | Changer l'illustration d'une invention | `front/public/images/inventions/<slug>.svg` (ou envoyer une image dans le champ **image** de Strapi : elle passe en priorité) |
 | Changer l'ordre / la durée des événements | `front/src/context/TraverseeContext.jsx` |
 
-## 9. Déploiement (pistes)
+## 9. Mettre en ligne
 
-- **Front** : `npm run build` puis déposer `front/dist` sur Netlify, Vercel ou GitHub Pages
-  (HTTPS obligatoire pour le service worker, sauf sur localhost). Définir `VITE_API_URL` avant le build.
-- **Backend** : Strapi sur Render, Railway ou Strapi Cloud. Sans backend en ligne, le site marche quand même
-  avec ses données intégrées.
+Tout est expliqué pas à pas dans **[DEPLOIEMENT.md](DEPLOIEMENT.md)** : Strapi sur Render (fichier `render.yaml`)
+et le front sur Vercel (fichier `front/vercel.json`), les deux gratuits.
+
+Le site ne dépend jamais du serveur pour s'afficher : il montre tout de suite sa version enregistrée
+(ou intégrée), puis se met à jour quand Strapi répond, même s'il met une minute à se réveiller.

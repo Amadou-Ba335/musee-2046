@@ -1,0 +1,37 @@
+# Configuration Render (« Blueprint ») : crée le serveur Strapi automatiquement.
+# Render lit ce fichier quand on choisit New + → Blueprint.
+services:
+  - type: web
+    name: musee-2046-backend
+    runtime: node
+    plan: free
+    rootDir: backend
+    buildCommand: npm install && npm run build
+    startCommand: npm run start
+    healthCheckPath: /_health
+    envVars:
+      - key: NODE_VERSION
+        value: "22"
+      - key: NODE_ENV
+        value: production
+      - key: HOST
+        value: 0.0.0.0
+      - key: STRAPI_TELEMETRY_DISABLED
+        value: "true"
+      # Adresse(s) du site autorisées à lire l'API (CORS). "*" = tout le monde.
+      # Mettez l'adresse Vercel une fois connue, ex. https://musee-2046.vercel.app
+      - key: CORS_ORIGINS
+        value: "*"
+      # Clés secrètes : Render les invente pour vous.
+      - key: APP_KEYS
+        generateValue: true
+      - key: API_TOKEN_SALT
+        generateValue: true
+      - key: ADMIN_JWT_SECRET
+        generateValue: true
+      - key: TRANSFER_TOKEN_SALT
+        generateValue: true
+      - key: JWT_SECRET
+        generateValue: true
+      - key: ENCRYPTION_KEY
+        generateValue: true

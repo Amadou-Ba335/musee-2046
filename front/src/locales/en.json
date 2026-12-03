@@ -41,7 +41,8 @@
     "horsLigne": "You are offline.",
     "lent": "Slow connection detected · the museum uses its saved data to stay fast.",
     "tunnel": "No network in the tunnel (simulation) · the museum runs on its saved data.",
-    "reessayer": "Try again"
+    "reessayer": "Try again",
+    "reveil": "Connecting to the museum server… It can take up to a minute to wake up. Meanwhile, you are visiting the saved version."
   },
   "traversee": {
     "titre": "Crossing under the Channel",
@@ -55,13 +56,34 @@
     "etape": "Step {{n}} of {{total}}",
     "attente": "The journey will resume when you finish your activity.",
     "evenements": {
-      "embarquement": { "titre": "Boarding at Coquelles", "message": "Welcome aboard! The train leaves France. The museum has saved all its halls for the journey." },
-      "tunnel": { "titre": "Entering the tunnel", "message": "We are going under the sea: the screen switches to dark mode and the network is cut. Don't worry, the museum is still available." },
-      "remous": { "titre": "A few bumps", "message": "The train is shaking a little. Hold on, the tour goes on!" },
-      "controle": { "titre": "UK border check", "message": "Welcome to the United Kingdom! The museum now speaks English." },
-      "pause": { "titre": "Family break", "message": "Time for a family break! Choose an offline activity: a quiz or a bilingual challenge." },
-      "retourFr": { "titre": "Back to France", "message": "Back in France: the museum speaks French again, light and network are back." },
-      "arrivee": { "titre": "Arrival", "message": "Journey complete! Thank you for visiting the museum during the crossing." }
+      "embarquement": {
+        "titre": "Boarding at Coquelles",
+        "message": "Welcome aboard! The train leaves France. The museum has saved all its halls for the journey."
+      },
+      "tunnel": {
+        "titre": "Entering the tunnel",
+        "message": "We are going under the sea: the screen switches to dark mode and the network is cut. Don't worry, the museum is still available."
+      },
+      "remous": {
+        "titre": "A few bumps",
+        "message": "The train is shaking a little. Hold on, the tour goes on!"
+      },
+      "controle": {
+        "titre": "UK border check",
+        "message": "Welcome to the United Kingdom! The museum now speaks English."
+      },
+      "pause": {
+        "titre": "Family break",
+        "message": "Time for a family break! Choose an offline activity: a quiz or a bilingual challenge."
+      },
+      "retourFr": {
+        "titre": "Back to France",
+        "message": "Back in France: the museum speaks French again, light and network are back."
+      },
+      "arrivee": {
+        "titre": "Arrival",
+        "message": "Journey complete! Thank you for visiting the museum during the crossing."
+      }
     }
   },
   "pause": {

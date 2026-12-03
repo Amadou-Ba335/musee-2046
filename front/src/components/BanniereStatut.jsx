@@ -12,7 +12,7 @@ const STYLES = {
 
 export default function BanniereStatut() {
   const { t, i18n } = useTranslation()
-  const { musee, chargement, recharger } = useMusee()
+  const { musee, chargement, reveil, recharger } = useMusee()
   const { enLigne, lent } = useReseau()
   const { reseauCoupe } = useTraversee()
 
@@ -46,6 +46,10 @@ export default function BanniereStatut() {
       style = 'alerte'
       icone = '🐢'
       message = t('statut.lent')
+    } else if (reveil && musee.source !== 'serveur') {
+      style = 'info'
+      icone = '⏳'
+      message = t('statut.reveil')
     } else if (musee.source === 'serveur') {
       style = 'ok'
       icone = '🟢'
@@ -57,7 +61,7 @@ export default function BanniereStatut() {
     }
   }
 
-  const peutReessayer = !chargement && enLigne && !reseauCoupe && musee.source !== 'serveur'
+  const peutReessayer = !chargement && !reveil && enLigne && !reseauCoupe && musee.source !== 'serveur'
 
   return (
     <div className={`border-b ${STYLES[style]}`}>

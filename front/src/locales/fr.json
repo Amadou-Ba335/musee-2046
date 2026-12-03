@@ -41,7 +41,8 @@
     "horsLigne": "Vous êtes hors ligne.",
     "lent": "Connexion lente détectée · le musée utilise ses données enregistrées pour rester rapide.",
     "tunnel": "Réseau coupé dans le tunnel (simulation) · le musée fonctionne avec ses données enregistrées.",
-    "reessayer": "Réessayer"
+    "reessayer": "Réessayer",
+    "reveil": "Connexion au serveur du musée… Il peut mettre jusqu'à une minute à se réveiller. En attendant, vous visitez la version enregistrée."
   },
   "traversee": {
     "titre": "Traversée sous la Manche",
